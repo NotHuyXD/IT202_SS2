@@ -1,0 +1,12 @@
+CREATE TABLE Class (
+    MaLop INT PRIMARY KEY,
+    TenLop VARCHAR(50) NOT NULL,
+    NamHoc VARCHAR(10) NOT NULL
+);
+CREATE TABLE Student (
+    MaSV INT PRIMARY KEY,
+    HoTen VARCHAR(100) NOT NULL,
+    NgaySinh DATE,
+    MaLop INT NOT NULL,
+    FOREIGN KEY (MaLop) REFERENCES Class(MaLop)
+);
